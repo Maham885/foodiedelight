@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reserve Table | Foodie Delight</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav-main">
+      <div class="logo">
+        <img class="logo-img" src="images/resturrant logo.png" alt="Restaurant Logo" width="100" />
+         <span class="logo-text">Foodie Delight</span>
+      </div>
+      <nav class="nav-links">
+        <ul>
+          <li><a href="home.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="menu.html">MENU</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li class="call-to-action"><a href="reserve.html">RESERVE TABLE</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Reservation Section -->
+  <section class="reservation-section">
+    <div class="reservation-container">
+      <h2>Reserve Your Table</h2>
+      <p>Fill in your details and book a table at Foodie Delight!</p>
+      <form class="reservation-form" action="#" method="post">
+        <div class="form-grid">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <input type="tel" name="phone" placeholder="Phone Number" required />
+          <input type="date" name="date" required />
+          <input type="time" name="time" required />
+          <input type="number" name="guests" placeholder="Guests" min="1" required />
+        </div>
+        <button type="submit">Book Table</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="images/resturrant logo.png" alt="Foodie Delight Logo" width="60" />
+        <h3>Foodie Delight</h3>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Info</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Clifton Block 2, Karachi</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+        <p><i class="fa-solid fa-envelope"></i> info@foodiedelight.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Foodie Delight. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.hamburger').addEventListener('click', () => {
+      document.querySelector('.nav-links').classList.toggle('active');
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie's Delight | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="nav-main">
+            <div class="logo">
+                <img class="logo-img" src="images/resturrant logo.png" alt="Restaurant Logo" width="100">
+                 <span class="logo-text">Foodie Delight</span>
+            </div>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li class="call-to-action"><a href="reserve.html">RESERVE TABLE</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro-section">
+        <div class="left-container">
+            <div class="content">
+                <h4>Welcome to Foodie's Delight</h4>
+                <h1>Flavors That Excite, Atmosphere That Delights</h1>
+                <p>We serve mouth-watering dishes made with love and the finest ingredients. Whether you're craving classic comfort food or adventurous flavors, we have something special for every palate. Come experience culinary magic in a warm and welcoming ambiance.</p>
+                <div class="btns">
+                    <a class="learn-more" href="menu.html">View Menu</a>
+                    <a class="contact-us" href="contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-container">
+            <img class="main-image" src="./images/home.png" alt="Restaurant Food Image">
+        </div>
+    </section>
+
+    <section class="cars-listing">
+        <div class="cars-heading">
+            <div class="heading">
+                <h1>Why Dine With Us?</h1>
+                <p>Here’s what makes us your favorite dining destination.</p>
+            </div>
+        </div>
+
+        <div class="listing-section">
+            <div class="card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>Delicious Cuisine</h3>
+                <p>We serve a variety of cuisines freshly prepared by expert chefs.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-champagne-glasses"></i>
+                <h3>Cozy Ambiance</h3>
+                <p>Enjoy your meal in a relaxing and aesthetic environment.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-star"></i>
+                <h3>Top Reviews</h3>
+                <p>Rated 5 stars by hundreds of happy customers and food lovers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="cars-heading">
+            <div class="heading">
+                <h1>Meet Our Chefs</h1>
+                <p>Passionate culinary experts behind every dish we serve.</p>
+            </div>
+        </div>
+
+        <div class="contact-main">
+            <div class="left-info">
+                <div class="contact-no">
+                    <i class="fa-solid fa-user-chef"></i>
+                    <h1>Mr. Ibrahem</h1>
+                    <p>Head Chef</p>
+                </div>
+
+                <div class="address">
+                    <i class="fa-solid fa-user"></i>
+                    <h1>Sara Ali</h1>
+                    <p>Pastry Specialist</p>
+                </div>
+
+                <div class="email-info">
+                    <i class="fa-solid fa-user"></i>
+                    <h1>Muhammad</h1>
+                    <p>Grill Master</p>
+                </div>
+                <div class="email-info">
+                    <i class="fa-solid fa-user"></i>
+                    <h1>Ali</h1>
+                    <p>Fast Food Expert </p>
+                </div>
+                <div class="email-info">
+                    <i class="fa-solid fa-user"></i>
+                    <h1>Junaid</h1>
+                    <p>chinese Expert</p>
+                </div>
+                </div>
+            <div class="right-form">
+                <img src="./images/chef.png" alt="Chefs Image" style="width: 100%; border-radius: 10px;">
+            </div> 
+    </section>
+<!-- Footer -->
+ <footer class="footer">
+   <div class="footer-container">
+     <div class="footer-logo">
+       <img src="images/resturrant logo.png" alt="Foodie Delight Logo" width="60" />
+       <h3>Foodie Delight</h3>
+     </div>
+     <div class="footer-contact">
+       <h4>Contact Info</h4>
+       <p><i class="fa-solid fa-location-dot"></i> Clifton Block 2, Karachi</p>
+       <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+       <p><i class="fa-solid fa-envelope"></i> info@foodiedelight.com</p>
+     </div>
+   </div>
+   <div class="footer-bottom">
+     <p>&copy; 2025 Foodie Delight. All Rights Reserved.</p>
+   </div>
+ </footer>
+    <script>
+     document.querySelector(".hamburger").addEventListener("click", () => {
+         document.querySelector(".nav-links").classList.toggle("active");
+     });
+ </script>
+</body>
+
+</html>

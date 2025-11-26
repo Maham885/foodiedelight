@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie Delight | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav-main">
+      <div class="logo">
+        <img class="logo-img" src="images/resturrant logo.png" alt="Restaurant Logo" width="100" />
+         <span class="logo-text">Foodie Delight</span>
+      </div>
+      <nav class="nav-links">
+        <ul>
+          <li><a href="home.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="menu.html">MENU</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li class="call-to-action"><a href="reserve.html">RESERVE TABLE</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="contact-container">
+      <!-- Left Side: Form -->
+      <div class="contact-form">
+        <h2>Get in Touch</h2>
+        <p>Fill the form or reach us directly via the address below.</p>
+        <form action="#" method="post">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Right Side: Map + Info -->
+      <div class="contact-info">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28949.429544088956!2d67.02265900873973!3d24.812012783724838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33eebb682f4bd%3A0xefd2945bb34032be!2sClifton%2C%20Karachi!5e0!3m2!1sen!2s!4v1700000000000"
+          width="100%" height="250" style="border: 0;" allowfullscreen="" loading="lazy">
+        </iframe>
+        <div class="address-details">
+          <h3>Restaurant Address</h3>
+          <p><i class="fa-solid fa-location-dot"></i> Clifton Block 2, Karachi, Pakistan</p>
+          <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+          <p><i class="fa-solid fa-envelope"></i> info@foodiedelight.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Footer -->
+ <footer class="footer">
+   <div class="footer-container">
+     <div class="footer-logo">
+       <img src="images/resturrant logo.png" alt="Foodie Delight Logo" width="60" />
+       <h3>Foodie Delight</h3>
+     </div>
+     <div class="footer-contact">
+       <h4>Contact Info</h4>
+       <p><i class="fa-solid fa-location-dot"></i> Clifton Block 2, Karachi</p>
+       <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+       <p><i class="fa-solid fa-envelope"></i> info@foodiedelight.com</p>
+     </div>
+   </div>
+   <div class="footer-bottom">
+     <p>&copy; 2025 Foodie Delight. All Rights Reserved.</p>
+   </div>
+ </footer>
+  <script>
+    document.querySelector(".hamburger").addEventListener("click", () => {
+      document.querySelector(".nav-links").classList.toggle("active");
+    });
+  </script>
+</body>
+
+</html>

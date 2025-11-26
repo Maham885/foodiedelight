@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie's Delight | Menu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header>
+    <div class="nav-main">
+      <div class="logo">
+        <img class="logo-img" src="images/resturrant logo.png" alt="Restaurant Logo" width="100">
+        <span class="logo-text">Foodie Delight</span>
+      </div>
+      <nav class="nav-links">
+        <ul>
+          <li><a href="home.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="menu.html">MENU</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="call-to-action"><a href="Reserve table">RESERVE TABLE</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro-section">
+    <div class="left-container">
+      <div class="content">
+        <h4>Our Menu</h4>
+        <h1>Explore Our Best Dishes</h1>
+        <p>
+          We offer a wide variety of mouth-watering dishes to satisfy every craving. From starters to desserts, every bite is made with love and care.
+        </p>
+        <div class="btns">
+          <a class="learn-more" href="#">Order Now</a>
+          <a class="contact-us" href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-container">
+      <img class="main-image"
+        src="./images/menu.png"alt="Food Banner Image" />
+    </div>
+  </section>
+  <section class="cars-listing">
+    <div class="cars-heading">
+      <div class="heading">
+        <h1>Top Menu Items</h1>
+        <p>Enjoy our handpicked selection of favorites.</p>
+      </div>
+    </div>
+
+    <div class="listing-section menu-cards">
+      <div class="menu-card">
+        <img src="./images/beef burger.png" alt="Burger">
+        <div class="menu-info">
+          <h3>Classic Beef Burger</h3>
+          <p>Grilled beef patty with cheese, lettuce, and house sauce.</p>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="./images/pizza .png" alt="Pizza">
+        <div class="menu-info">
+          <h3>Tikka Pizza</h3>
+          <p>Fresh tomato sauce, mozzarella, and olives on crispy crust.</p>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="./images/alfredo pasta.png" alt="Pasta">
+        <div class="menu-info">
+          <h3>Creamy Alfredo Pasta</h3>
+          <p>Rich cream sauce with paresman cheese and Fried Vegies.</p>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="./images/beefsteak.png" alt="Beef steak">
+        <div class="menu-info">
+          <h3>Beef steak</h3>
+          <p>Juicy and Chewy Texture of Flavoured Beef.</p>
+        </div>
+    </div>
+  </section>
+  <!-- Footer -->
+ <footer class="footer">
+   <div class="footer-container">
+     <div class="footer-logo">
+       <img src="images/resturrant logo.png" alt="Foodie Delight Logo" width="60" />
+       <h3>Foodie Delight</h3>
+     </div>
+     <div class="footer-contact">
+       <h4>Contact Info</h4>
+       <p><i class="fa-solid fa-location-dot"></i> Clifton Block 2, Karachi</p>
+       <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+       <p><i class="fa-solid fa-envelope"></i> info@foodiedelight.com</p>
+     </div>
+   </div>
+   <div class="footer-bottom">
+     <p>&copy; 2025 Foodie Delight. All Rights Reserved.</p>
+   </div>
+ </footer>
+
+
+
+
+
+
+
+
+
+
+  <script>
+    document.querySelector(".hamburger").addEventListener("click", () => {
+      document.querySelector(".nav-links").classList.toggle("active");
+    });
+  </script>
+</body>
+
+</html>

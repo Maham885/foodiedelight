@@ -1,0 +1,739 @@
+/* Reset & Base Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #fffdf6;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header Navigation */
+header {
+    background-color: #fff;
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links ul li a {
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+.nav-links ul li a:hover,
+.call-to-action a {
+    background-color: #161515;
+    color: white;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-text {
+  font-size: 60px;
+  font-weight: bold;
+  color: #ff914d; /* You can change this to match your theme */
+  font-family: 'Segoe UI', sans-serif;
+}
+/* Hamburger for Mobile */
+.hamburger {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Hero / Intro Section */
+.intro-section {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px 40px;
+    align-items: center;
+    background-color: #fff4e6;
+}
+
+.left-container {
+    flex: 1;
+    padding-right: 30px;
+}
+
+.right-container {
+    flex: 1;
+    text-align: center;
+}
+
+.main-image {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.content h4 {
+    color: #ff914d;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.content h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.btns a {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 10px;
+    border-radius: 30px;
+    background-color: #ff914d;
+    color: #fff;
+    transition: background 0.3s ease;
+}
+
+.btns a:hover {
+    background-color: #e6732d;
+}
+
+/* Why Us / Features Section */
+.cars-listing {
+    padding: 60px 40px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.heading h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.heading p {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.listing-section {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #fffaf1;
+    border-radius: 12px;
+    padding: 30px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card i {
+    font-size: 32px;
+    color: #ff914d;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+}
+.listing-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Meet Our Team Section */
+.contact-section {
+    padding: 60px 40px;
+    background-color: #fff4e6;
+}
+
+.contact-main {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+.left-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.left-info div {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.left-info div i {
+    font-size: 30px;
+    color: #ff914d;
+}
+
+.left-info h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.left-info p {
+    font-size: 14px;
+    color: #777;
+}
+
+.right-form {
+    flex: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .intro-section, .contact-main, .listing-section {
+        flex-direction: column;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        background: #fff;
+        position: absolute;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        padding: 20px 0;
+        transition: left 0.3s ease;
+    }
+
+    .nav-links.active ul {
+        left: 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+/* added css for menu pg */
+.menu-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.menu-card {
+  background: #fffaf1;
+  width: 270px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.menu-info h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.menu-info p {
+  font-size: 14px;
+  color: #000000;
+}
+/* added css for contact pg */
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fffaf1;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Navbar */
+.nav-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 20px 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-img {
+  width: 100px;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links ul li a:hover {
+  color: #ff914d;
+}
+
+.call-to-action a {
+  background-color: #ff914d;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.call-to-action a:hover {
+  background-color: #ff7b29;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 60px 20px;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.contact-form,
+.contact-info {
+  flex: 1 1 400px;
+}
+
+.contact-form h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.contact-form p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #777;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.contact-form button {
+  padding: 12px;
+  background-color: #ff914d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #ff7b29;
+}
+
+.contact-info iframe {
+  border-radius: 8px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.address-details h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #333;
+}
+
+.address-details p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.address-details i {
+  color: #ff914d;
+  margin-right: 8px;
+}
+/* Add CSS for Reserve pg */
+/* Reservation Section */
+.reservation-section {
+  background-color: #fffaf1;
+  padding: 60px 20px;
+}
+
+.reservation-container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.reservation-container h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.reservation-container p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-grid input {
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.reservation-form button {
+  padding: 14px;
+  background-color: #ff914d;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reservation-form button:hover {
+  background-color: #ff7b29;
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Footer */
+.footer {
+  background-color: #2e2e2e;
+  color: #fff;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo h3 {
+  margin-top: 10px;
+  font-size: 22px;
+  color: #ff914d;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #ff914d;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #ff914d;
+}
+
+.footer-contact p {
+  margin: 6px 0;
+}
+
+.footer-contact i {
+  margin-right: 8px;
+  color: #ff914d;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links ul {
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 200px;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+  }
+
+  .nav-links.active ul {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+  /* for responsivness*/
+}
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    width: 200px;
+    display: none;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.active {
+    display: block;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-main {
+    position: relative;
+  }
+}
+@media (max-width: 768px) {
+  .nav-main {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .logo-text {
+    font-size: 30px;
+  }
+}
+@media (max-width: 768px) {
+  .nav-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    padding: 10px 20px;
+    position: relative;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    font-size: 28px;
+    color: #ff914d;
+    text-align: left;
+  }
+
+  .hamburger {
+    display: block;
+    font-size: 24px;
+    color: #333;
+    cursor: pointer;
+    margin-left: 20px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    width: 220px;
+    display: none;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    display: block;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links ul li {
+    width: 100%;
+  }
+
+  .nav-links ul li a {
+    display: block;
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+
+
+

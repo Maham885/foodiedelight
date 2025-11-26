@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodie's Delight | About</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="nav-main">
+            <div class="logo">
+                 <img class="logo-img" src="images/resturrant logo.png" alt="Restaurant Logo" width="100">
+                <span class="logo-text">Foodie Delight</span>
+            </div>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li class="call-to-action"><a href="reserve.html">RESERVE TABLE</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro-section">
+        <div class="left-container">
+            <div class="content">
+                <h4>About Foodie's Delight</h4>
+                <h1>Serving Passion on Every Plate</h1>
+                <p>
+                    Foodie’s Delight started as a small family-run kitchen with a
+                    dream—to share love through food. Over the years, we have grown
+                    into a full-service restaurant known for rich flavors, quality
+                    ingredients, and warm hospitality. Our chefs blend tradition with
+                    innovation to bring you dishes that warm the heart and excite the
+                    palate.
+                </p>
+                <div class="btns">
+                    <a class="learn-more" href="menu.html">Our Menu</a>
+                    <a class="contact-us" href="contact.html">Contact Team</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-container">
+            <img class="main-image"
+                src="./images/resturant image.png"alt="About Restaurant Image" />
+        </div>
+    </section>
+
+    <section class="cars-listing">
+        <div class="cars-heading">
+            <div class="heading">
+                <h1>Our Story</h1>
+                <p>Here's what makes our journey unique and flavorful.</p>
+            </div>
+        </div>
+
+        <div class="listing-section">
+            <div class="card">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>Fresh Ingredients</h3>
+                <p>We source local and organic produce for every dish we prepare.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-heart"></i>
+                <h3>Family Tradition</h3>
+                <p>Passed-down recipes that remind you of home, made with love.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-globe"></i>
+                <h3>Global Flavors</h3>
+                <p>Our menu features a blend of cultures and tastes from around the world.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="cars-heading">
+            <div class="heading">
+                <h1>Meet Our Founders</h1>
+                <p>People who brought this dream to life.</p>
+            </div>
+        </div>
+
+        <div class="contact-main">
+            <div class="left-info">
+                <div class="contact-no">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <h1>Mr. Fazal</h1>
+                    <p>Co-Founder & Executive Chef</p>
+                </div>
+
+                <div class="address">
+                    <i class="fa-solid fa-user"></i>
+                    <h1>Chef Mubashir</h1>
+                    <p>Co-Founder & General Manager</p>
+                </div>
+            </div>
+
+            <div class="right-form">
+                <img src="./images/chef owner.png"alt="Founder Team Image" style="width: 100%; border-radius: 10px;" />
+            </div>
+        </div>
+    </section>
+<!-- Footer -->
+<footer class="footer">
+   <div class="footer-container">
+     <div class="footer-logo">
+       <img src="images/resturrant logo.png" alt="Foodie Delight Logo" width="60" />
+       <h3>Foodie Delight</h3>
+     </div>
+     <div class="footer-contact">
+       <h4>Contact Info</h4>
+       <p><i class="fa-solid fa-location-dot"></i> Clifton Block 2, Karachi</p>
+       <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+       <p><i class="fa-solid fa-envelope"></i> info@foodiedelight.com</p>
+     </div>
+   </div>
+   <div class="footer-bottom">
+     <p>&copy; 2025 Foodie Delight. All Rights Reserved.</p>
+   </div>
+ </footer>
+    <p>&copy; 2025 Foodie Delight. All Rights Reserved.</p>
+  </div>
+</footer>
+    <script>
+        document.querySelector(".hamburger").addEventListener("click", () => {
+            document.querySelector(".nav-links").classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>
